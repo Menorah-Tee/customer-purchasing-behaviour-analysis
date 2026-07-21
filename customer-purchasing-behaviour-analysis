@@ -1,0 +1,222 @@
+# Customer Purchasing Behaviour Analysis Using SQL
+
+## Project Overview
+
+This project analyzes customer purchasing behaviour using SQL to uncover valuable business insights that support data-driven decision-making. The analysis focuses on customer demographics, regional performance, purchasing patterns, loyalty, and customer value to identify opportunities for business growth and customer retention.
+
+The project demonstrates advanced SQL techniques such as Common Table Expressions (CTEs), Window Functions, Aggregate Functions, CASE statements, Customer Segmentation, and Ranking Functions.
+
+---
+
+## Business Problem
+
+Businesses need to understand their customers' purchasing behaviour to improve customer retention, optimize marketing strategies, and increase revenue. This project answers key business questions by analyzing customer demographics, purchasing habits, loyalty levels, and regional performance.
+
+---
+
+## Objectives
+
+The analysis aims to:
+
+- Understand the overall customer profile and purchasing behaviour.
+- Identify the highest-performing regions.
+- Analyze purchasing behaviour across different age groups.
+- Examine how income influences purchasing behaviour.
+- Evaluate the impact of customer loyalty on revenue.
+- Identify high-value customers.
+- Recommend marketing and customer retention strategies.
+
+---
+
+## Dataset Information
+
+Dataset Name: Customer Purchasing Behaviour
+
+Source: Kaggle
+
+### Dataset Features
+
+| Column | Description |
+|---------|-------------|
+| customer_id | Unique customer identifier |
+| age | Customer age |
+| annual_income | Annual income (USD) |
+| purchase_amount | Purchase amount (USD) |
+| purchase_frequency | Number of purchases per year |
+| region | Customer region (North, South, East, West) |
+| loyalty_score | Customer loyalty score |
+
+---
+
+## Tools Used
+
+- MySQL Workbench
+- SQL
+- GitHub
+
+---
+
+## SQL Concepts Demonstrated
+
+- Common Table Expressions (CTEs)
+- Aggregate Functions
+- CASE Statements
+- Window Functions
+- NTILE()
+- DENSE_RANK()
+- RANK()
+- GROUP BY
+- ORDER BY
+- ROUND()
+
+---
+
+# Business Questions
+
+1. What is the overall performance of the customer base?
+2. Which region contributes the highest revenue?
+3. Which age group generates the most business value?
+4. Does customer income influence purchasing behaviour?
+5. How does customer loyalty affect purchasing behaviour?
+6. Who are the company's highest-value customers?
+7. Which customer segments should be prioritized for marketing and retention?
+
+---
+
+# Analysis Summary
+
+### Executive Overview
+
+Analyzed overall customer performance by calculating:
+
+- Total Customers
+- Total Revenue
+- Revenue per Customer
+- Average Age
+- Average Income
+- Average Purchase Amount
+- Average Purchase Frequency
+- Average Loyalty Score
+
+---
+
+### Regional Performance Analysis
+
+Compared each region based on:
+
+- Customer Count
+- Total Revenue
+- Revenue Contribution
+- Average Purchase Amount
+- Average Income
+- Average Loyalty Score
+- Purchase Frequency
+
+---
+
+### Age Segment Analysis
+
+Customers were grouped into:
+
+- Young Adults (22–30)
+- Early Career (31–40)
+- Mid Career (41–50)
+- Mature Customers (51–55)
+
+The analysis compared customer count, revenue, purchasing behaviour, loyalty, and purchase frequency across each age segment.
+
+---
+
+### Income Tier Analysis
+
+Customers were segmented into three income tiers using the NTILE() window function to evaluate spending behaviour across balanced income groups.
+
+---
+
+### Loyalty Performance Analysis
+
+Customers were categorized into:
+
+- Low Loyalty
+- Medium Loyalty
+- High Loyalty
+
+The analysis evaluated each group's revenue contribution, purchasing behaviour, and customer engagement.
+
+---
+
+### High-Value Customer Analysis
+
+Customers were ranked using a Customer Value Score based on purchase amount, purchase frequency, and loyalty score to identify the company's most valuable customers.
+
+---
+
+### Marketing Opportunity Matrix
+
+Combined customer region and loyalty level to identify high-performing customer segments and potential marketing opportunities.
+
+---
+
+# Key Insights
+- The West region generated the highest revenue, contributing 38.81% of total revenue.
+- Customers aged 41–50 (Mid Career) contributed the highest overall revenue.
+- Customers aged 51–55 (Mature Customers) recorded the highest average purchase amount, annual income, loyalty score, and purchase frequency.
+- High Loyalty customers generated 57.53% of total revenue, demonstrating the importance of customer retention.
+- The West–High Loyalty segment generated the highest revenue among all customer segments.
+- Young Adults (22–30) contributed the lowest revenue and recorded the lowest loyalty scores, highlighting an opportunity to improve engagement.
+
+---
+
+# Business Recommendations
+
+- Increase marketing investment in the West region to maximize revenue.
+- Strengthen loyalty programs to encourage repeat purchases.
+- Develop premium offers for Mid Career and Mature Customers.
+- Launch targeted campaigns to improve engagement among Young Adults.
+- Prioritize retention strategies for high-value customers.
+- Replicate successful marketing strategies from the West region across other regions.
+
+---
+
+## Skills Demonstrated
+
+- SQL Query Writing
+- Customer Segmentation
+- Data Aggregation
+- Window Functions
+- Common Table Expressions (CTEs)
+- Business Analysis
+- Revenue Analysis
+- Customer Analytics
+- Data-Driven Decision Making
+
+---
+
+# Conclusion
+
+This project demonstrates how SQL can be used to transform raw customer data into actionable business insights. The findings provide valuable recommendations that can support customer retention, marketing optimization, and revenue growth.
+
+---
+
+## Repository Structure
+
+customer-purchasing-behaviour-analysis/
+│
+├── README.md
+├── customer_purchasing_behaviour.sql
+├── dataset/
+│   └── customer_purchasing_behaviour.csv
+└── screenshots/
+    ├── executive_overview.png
+    ├── regional_performance.png
+    ├── age_segment_analysis.png
+    ├── income_tier_analysis.png
+    ├── loyalty_analysis.png
+    ├── high_value_customers.png
+    └── marketing_opportunity_matrix.png
+---
+
+## Author
+
+Olatunde Tomisin Mary
+ Data Analyst skilled in SQL, Excel, and Power BI, with a passion for transforming data into actionable business insights.
